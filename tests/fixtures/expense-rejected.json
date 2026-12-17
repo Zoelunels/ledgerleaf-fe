@@ -1,0 +1,60 @@
+{
+  "id": "b99d37c4-eed5-4bdc-afbb-dfd57bf3d91a",
+  "number": "EXP-000013",
+  "vendorId": "fe1a50b5-f90d-4e13-85ab-55a251356806",
+  "vendorName": "CloudNusa Hosting (demo)",
+  "categoryId": "2e2f594e-777d-4e02-9378-20c04d4e3261",
+  "categoryName": "Software and subscriptions",
+  "expenseAccountId": "cceea008-cd41-4f03-98b0-82e859f96a7a",
+  "description": "Point-of-sale hosting (possible duplicate)",
+  "expenseDate": "2026-12-15",
+  "dueDate": null,
+  "amount": "5000000.0000",
+  "taxAmount": "0.0000",
+  "currency": "IDR",
+  "paymentMethod": "bank_transfer",
+  "paidFromBankAccountId": null,
+  "paidFromBankName": null,
+  "paymentStatus": "unpaid",
+  "paidDate": null,
+  "paymentJournalId": null,
+  "status": "rejected",
+  "journalId": null,
+  "journalNumber": null,
+  "notes": "",
+  "createdBy": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+  "createdByName": "Demo Accountant",
+  "submittedBy": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+  "createdAt": "2026-12-17T04:47:38.385Z",
+  "updatedAt": "2026-12-16T10:00:00.000Z",
+  "events": [
+    {
+      "id": "44",
+      "action": "created",
+      "fromStatus": null,
+      "toStatus": "draft",
+      "actorName": "Demo Accountant",
+      "note": "",
+      "createdAt": "2026-12-17T04:47:38.385Z"
+    },
+    {
+      "id": "45",
+      "action": "submitted",
+      "fromStatus": "draft",
+      "toStatus": "submitted",
+      "actorName": "Demo Accountant",
+      "note": "",
+      "createdAt": "2026-12-17T04:47:38.415Z"
+    },
+    {
+      "id": "46",
+      "action": "rejected",
+      "fromStatus": "submitted",
+      "toStatus": "rejected",
+      "actorName": "Demo Approver",
+      "note": "Duplicate of the November hosting invoice",
+      "createdAt": "2026-12-17T04:47:38.439Z"
+    }
+  ],
+  "attachments": []
+}

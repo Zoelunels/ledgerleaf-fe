@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "35d4562a-dfaf-4412-be3d-86fb0b19c19d",
+      "bankAccountId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+      "bankAccountName": "Operating account",
+      "fileName": "operating-oct-dec-2026.csv",
+      "fileSha256": "e824888bb91c070fbb88366ca7a93afcefba93d3bedd763dff3fc8dce690cd44",
+      "dateFormat": "iso",
+      "totalRows": 17,
+      "importedRows": 17,
+      "duplicateRows": 0,
+      "errorRows": 0,
+      "errors": [],
+      "createdByName": "Demo Accountant",
+      "createdAt": "2026-12-17T04:47:38.615Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+      "name": "Operating account",
+      "bankName": "Demo Bank",
+      "currency": "IDR",
+      "openingBalance": "50000000.0000",
+      "openingBalanceDate": "2026-10-01",
+      "ledgerAccountId": "b5ca3897-9b6f-4cfa-8a1d-b62ec0f3162d",
+      "isActive": true,
+      "createdAt": "2026-12-17T04:47:35.762Z",
+      "ledgerCode": "1100",
+      "ledgerName": "Bank",
+      "bookBalance": "95450000.0000",
+      "transactionCount": 17,
+      "unmatchedCount": 2,
+      "accountMask": "••••5678"
+    },
+    {
+      "id": "65ea2479-4abe-48d0-9ed1-3b1a1b76b951",
+      "name": "Savings account",
+      "bankName": "Demo Bank",
+      "currency": "IDR",
+      "openingBalance": "20000000.0000",
+      "openingBalanceDate": "2026-10-01",
+      "ledgerAccountId": "55b0ca82-71f1-4859-be00-ee12c04b9735",
+      "isActive": true,
+      "createdAt": "2026-12-17T04:47:35.902Z",
+      "ledgerCode": "1110",
+      "ledgerName": "Bank - Savings",
+      "bookBalance": "20210000.0000",
+      "transactionCount": 0,
+      "unmatchedCount": 0,
+      "accountMask": "••••5432"
+    }
+  ]
+}

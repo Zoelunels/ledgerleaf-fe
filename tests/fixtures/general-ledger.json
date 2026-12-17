@@ -1,0 +1,93 @@
+{
+  "from": "2026-12-01",
+  "to": "2026-12-16",
+  "sections": [
+    {
+      "account": {
+        "id": "b5ca3897-9b6f-4cfa-8a1d-b62ec0f3162d",
+        "code": "1100",
+        "name": "Bank",
+        "type": "asset",
+        "normalBalance": "debit"
+      },
+      "openingBalance": "79150000.0000",
+      "totalDebit": "48300000.0000",
+      "totalCredit": "32000000.0000",
+      "closingBalance": "95450000.0000",
+      "lines": [
+        {
+          "lineId": "1df98c68-47fd-4244-ba27-a3662cac2ed7",
+          "journalId": "53334a6d-a3a4-46f5-8a05-8eaf66802a52",
+          "journalNumber": "JE-000018",
+          "transactionDate": "2026-12-05",
+          "postingDate": "2026-12-05",
+          "reference": "SALES-DEC",
+          "description": "Daily sales deposit (SALES-DEC)",
+          "debit": "48000000.0000",
+          "credit": "0.0000",
+          "runningBalance": "127150000.0000"
+        },
+        {
+          "lineId": "4f6a729c-b14d-4214-82a2-380a6e21c6f0",
+          "journalId": "14de5959-0aa1-4b0e-bee6-594f278723f6",
+          "journalNumber": "JE-000019",
+          "transactionDate": "2026-12-06",
+          "postingDate": "2026-12-06",
+          "reference": "COGS-DEC",
+          "description": "Cost of goods sold (COGS-DEC)",
+          "debit": "0.0000",
+          "credit": "19200000.0000",
+          "runningBalance": "107950000.0000"
+        },
+        {
+          "lineId": "efff8599-67e0-4580-ba9f-6b79edc2ce31",
+          "journalId": "ad923d9a-4d0b-48d3-8159-c9789bb5a020",
+          "journalNumber": "JE-000020",
+          "transactionDate": "2026-12-08",
+          "postingDate": "2026-12-08",
+          "reference": "EXP-000007",
+          "description": "Shop rent, December",
+          "debit": "0.0000",
+          "credit": "12000000.0000",
+          "runningBalance": "95950000.0000"
+        },
+        {
+          "lineId": "264b20aa-8203-4e1e-aac0-0594f1ddfe93",
+          "journalId": "40ff7de7-0cf2-4158-a2ed-fe918a8a63d4",
+          "journalNumber": "JE-000021",
+          "transactionDate": "2026-12-09",
+          "postingDate": "2026-12-09",
+          "reference": "EXP-000008",
+          "description": "Printer paper",
+          "debit": "0.0000",
+          "credit": "500000.0000",
+          "runningBalance": "95450000.0000"
+        },
+        {
+          "lineId": "cc0f43b3-cc16-4ccc-8620-f7fa8dcea69c",
+          "journalId": "cb13d30c-7eaa-4adb-9dab-60ac224b0655",
+          "journalNumber": "JE-000023",
+          "transactionDate": "2026-12-10",
+          "postingDate": "2026-12-10",
+          "reference": "",
+          "description": "Courier paid (booked to wrong account)",
+          "debit": "0.0000",
+          "credit": "300000.0000",
+          "runningBalance": "95150000.0000"
+        },
+        {
+          "lineId": "30717cb2-ab46-4285-9686-036d85e122fc",
+          "journalId": "888ce9cb-da56-4e38-8e2c-3e20fdd7eff2",
+          "journalNumber": "JE-000024",
+          "transactionDate": "2026-12-11",
+          "postingDate": "2026-12-11",
+          "reference": "JE-000023",
+          "description": "Reversal of JE-000023: Posted without an invoice",
+          "debit": "300000.0000",
+          "credit": "0.0000",
+          "runningBalance": "95450000.0000"
+        }
+      ]
+    }
+  ]
+}

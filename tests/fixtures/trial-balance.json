@@ -1,0 +1,114 @@
+{
+  "from": null,
+  "to": "2026-12-16",
+  "basis": "cumulative",
+  "rows": [
+    {
+      "accountId": "b5ca3897-9b6f-4cfa-8a1d-b62ec0f3162d",
+      "code": "1100",
+      "name": "Bank",
+      "type": "asset",
+      "debit": "95450000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "55b0ca82-71f1-4859-be00-ee12c04b9735",
+      "code": "1110",
+      "name": "Bank - Savings",
+      "type": "asset",
+      "debit": "20210000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "5e6d5ac9-7fe4-49ea-b3da-04b35e0bbc02",
+      "code": "2000",
+      "name": "Accounts Payable",
+      "type": "liability",
+      "debit": "0.0000",
+      "credit": "3700000.0000"
+    },
+    {
+      "accountId": "1cb67ccb-f55c-4995-9271-c8555168f1a2",
+      "code": "3000",
+      "name": "Owner's Equity",
+      "type": "equity",
+      "debit": "0.0000",
+      "credit": "70000000.0000"
+    },
+    {
+      "accountId": "c9daf672-863a-4e89-8fa3-c9ea09c9430b",
+      "code": "4000",
+      "name": "Sales Revenue",
+      "type": "revenue",
+      "debit": "0.0000",
+      "credit": "143000000.0000"
+    },
+    {
+      "accountId": "e5a6b25f-d1a8-499d-be60-c1f6a882c274",
+      "code": "4900",
+      "name": "Other Income",
+      "type": "revenue",
+      "debit": "0.0000",
+      "credit": "210000.0000"
+    },
+    {
+      "accountId": "95389adb-8ff6-40d7-8be5-43ab601894ae",
+      "code": "5000",
+      "name": "Office Supplies Expense",
+      "type": "expense",
+      "debit": "1250000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "6f6f7fb2-8895-404c-bd79-776a1b8ed42a",
+      "code": "5100",
+      "name": "Transportation Expense",
+      "type": "expense",
+      "debit": "1800000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "33be5410-0121-43c5-9d67-26d5f3b0a5eb",
+      "code": "5200",
+      "name": "Utilities Expense",
+      "type": "expense",
+      "debit": "2550000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "cceea008-cd41-4f03-98b0-82e859f96a7a",
+      "code": "5400",
+      "name": "Software and Subscriptions Expense",
+      "type": "expense",
+      "debit": "2400000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "adf9f58c-4534-4f04-a0dc-2e77a3f4a683",
+      "code": "5500",
+      "name": "Rent Expense",
+      "type": "expense",
+      "debit": "36000000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "3e559f07-fa74-4403-aebf-0d749ee27244",
+      "code": "5800",
+      "name": "Cost of Goods Sold",
+      "type": "expense",
+      "debit": "57200000.0000",
+      "credit": "0.0000"
+    },
+    {
+      "accountId": "6fa8f7e5-f542-49a8-9234-0d338840935f",
+      "code": "5900",
+      "name": "Bank Charges",
+      "type": "expense",
+      "debit": "50000.0000",
+      "credit": "0.0000"
+    }
+  ],
+  "totalDebit": "216910000.0000",
+  "totalCredit": "216910000.0000",
+  "balanced": true
+}

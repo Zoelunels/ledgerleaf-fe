@@ -1,0 +1,69 @@
+{
+  "id": "5fb11bb4-5491-45ac-857f-4bb95d24d1e2",
+  "number": "EXP-000009",
+  "vendorId": "12874cb1-2d75-4af3-93c0-dd1a2c488769",
+  "vendorName": "Listrik Mandiri Utilities (demo)",
+  "categoryId": "7f9a1240-c4b6-447b-8349-31979bd30d00",
+  "categoryName": "Utilities",
+  "expenseAccountId": "33be5410-0121-43c5-9d67-26d5f3b0a5eb",
+  "description": "Electricity, December",
+  "expenseDate": "2026-12-12",
+  "dueDate": "2027-01-10",
+  "amount": "1300000.0000",
+  "taxAmount": "0.0000",
+  "currency": "IDR",
+  "paymentMethod": "bank_transfer",
+  "paidFromBankAccountId": null,
+  "paidFromBankName": null,
+  "paymentStatus": "unpaid",
+  "paidDate": null,
+  "paymentJournalId": null,
+  "status": "posted",
+  "journalId": "cad5068d-f07e-4200-b8e7-e3ab8296810c",
+  "journalNumber": "JE-000022",
+  "notes": "",
+  "createdBy": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+  "createdByName": "Demo Accountant",
+  "submittedBy": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+  "createdAt": "2026-12-17T04:47:38.072Z",
+  "updatedAt": "2026-12-16T10:00:00.000Z",
+  "events": [
+    {
+      "id": "34",
+      "action": "created",
+      "fromStatus": null,
+      "toStatus": "draft",
+      "actorName": "Demo Accountant",
+      "note": "",
+      "createdAt": "2026-12-17T04:47:38.072Z"
+    },
+    {
+      "id": "35",
+      "action": "submitted",
+      "fromStatus": "draft",
+      "toStatus": "submitted",
+      "actorName": "Demo Accountant",
+      "note": "",
+      "createdAt": "2026-12-17T04:47:38.102Z"
+    },
+    {
+      "id": "36",
+      "action": "approved",
+      "fromStatus": "submitted",
+      "toStatus": "approved",
+      "actorName": "Demo Approver",
+      "note": "",
+      "createdAt": "2026-12-17T04:47:38.125Z"
+    },
+    {
+      "id": "37",
+      "action": "posted",
+      "fromStatus": "approved",
+      "toStatus": "posted",
+      "actorName": "Demo Accountant",
+      "note": "JE-000022",
+      "createdAt": "2026-12-17T04:47:38.153Z"
+    }
+  ],
+  "attachments": []
+}

@@ -1,0 +1,31 @@
+{
+  "fileName": "p.csv",
+  "columns": [
+    "date",
+    "description",
+    "reference",
+    "debit",
+    "credit"
+  ],
+  "totalRows": 2,
+  "newRows": 1,
+  "duplicateRows": 0,
+  "errorRows": 1,
+  "errors": [
+    {
+      "sourceRow": 3,
+      "message": "Invalid date \"bad\" (expected YYYY-MM-DD)"
+    }
+  ],
+  "rows": [
+    {
+      "sourceRow": 2,
+      "date": "2026-12-16",
+      "description": "NEW ROW",
+      "reference": "",
+      "debit": "100.0000",
+      "credit": "0.0000",
+      "status": "new"
+    }
+  ]
+}

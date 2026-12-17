@@ -1,0 +1,52 @@
+{
+  "id": "cb13d30c-7eaa-4adb-9dab-60ac224b0655",
+  "number": "JE-000023",
+  "status": "reversed",
+  "transactionDate": "2026-12-10",
+  "postingDate": "2026-12-10",
+  "description": "Courier paid (booked to wrong account)",
+  "reference": "",
+  "sourceType": "manual",
+  "sourceId": null,
+  "sourceRef": null,
+  "currency": "IDR",
+  "reversesId": null,
+  "reversedById": "888ce9cb-da56-4e38-8e2c-3e20fdd7eff2",
+  "reversalReason": null,
+  "createdBy": {
+    "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+    "name": "Demo Accountant"
+  },
+  "postedBy": {
+    "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+    "name": "Demo Accountant"
+  },
+  "createdAt": "2026-12-17T04:47:38.463Z",
+  "postedAt": "2026-12-16T10:00:00.000Z",
+  "totalDebit": "300000.0000",
+  "totalCredit": "300000.0000",
+  "lines": [
+    {
+      "id": "f0898a9c-2532-4548-9a59-2a9a66b38cec",
+      "lineNo": 1,
+      "accountId": "6f6f7fb2-8895-404c-bd79-776a1b8ed42a",
+      "accountCode": "5100",
+      "accountName": "Transportation Expense",
+      "debit": "300000.0000",
+      "credit": "0.0000",
+      "description": "",
+      "metadata": {}
+    },
+    {
+      "id": "cc0f43b3-cc16-4ccc-8620-f7fa8dcea69c",
+      "lineNo": 2,
+      "accountId": "b5ca3897-9b6f-4cfa-8a1d-b62ec0f3162d",
+      "accountCode": "1100",
+      "accountName": "Bank",
+      "debit": "0.0000",
+      "credit": "300000.0000",
+      "description": "",
+      "metadata": {}
+    }
+  ]
+}

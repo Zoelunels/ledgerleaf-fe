@@ -1,0 +1,52 @@
+{
+  "id": "73a25716-b6df-447c-bca9-447a591d30d7",
+  "number": null,
+  "status": "draft",
+  "transactionDate": "2026-12-16",
+  "postingDate": null,
+  "description": "Staff snacks (draft, not posted)",
+  "reference": "",
+  "sourceType": "manual",
+  "sourceId": null,
+  "sourceRef": null,
+  "currency": "IDR",
+  "reversesId": null,
+  "reversedById": null,
+  "reversalReason": null,
+  "createdBy": {
+    "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+    "name": "Demo Accountant"
+  },
+  "postedBy": {
+    "id": null,
+    "name": null
+  },
+  "createdAt": "2026-12-17T04:47:38.586Z",
+  "postedAt": null,
+  "totalDebit": "150000.0000",
+  "totalCredit": "150000.0000",
+  "lines": [
+    {
+      "id": "eb259675-0190-4535-b4a9-b7b385407d5e",
+      "lineNo": 1,
+      "accountId": "2bc2e4a3-9676-4797-9b7b-eafa74d84ba8",
+      "accountCode": "5300",
+      "accountName": "Meals and Entertainment Expense",
+      "debit": "150000.0000",
+      "credit": "0.0000",
+      "description": "",
+      "metadata": {}
+    },
+    {
+      "id": "f4b9de17-8b15-423c-9d32-cb3d77c43821",
+      "lineNo": 2,
+      "accountId": "b5ca3897-9b6f-4cfa-8a1d-b62ec0f3162d",
+      "accountCode": "1100",
+      "accountName": "Bank",
+      "debit": "0.0000",
+      "credit": "150000.0000",
+      "description": "",
+      "metadata": {}
+    }
+  ]
+}

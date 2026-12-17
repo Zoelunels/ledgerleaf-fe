@@ -1,0 +1,76 @@
+{
+  "from": "2026-10-01",
+  "to": "2026-12-16",
+  "revenue": [
+    {
+      "accountId": "c9daf672-863a-4e89-8fa3-c9ea09c9430b",
+      "code": "4000",
+      "name": "Sales Revenue",
+      "amount": "143000000.0000"
+    }
+  ],
+  "totalRevenue": "143000000.0000",
+  "costOfGoodsSold": [
+    {
+      "accountId": "3e559f07-fa74-4403-aebf-0d749ee27244",
+      "code": "5800",
+      "name": "Cost of Goods Sold",
+      "amount": "57200000.0000"
+    }
+  ],
+  "totalCostOfGoodsSold": "57200000.0000",
+  "grossProfit": "85800000.0000",
+  "operatingExpenses": [
+    {
+      "accountId": "95389adb-8ff6-40d7-8be5-43ab601894ae",
+      "code": "5000",
+      "name": "Office Supplies Expense",
+      "amount": "1250000.0000"
+    },
+    {
+      "accountId": "6f6f7fb2-8895-404c-bd79-776a1b8ed42a",
+      "code": "5100",
+      "name": "Transportation Expense",
+      "amount": "1800000.0000"
+    },
+    {
+      "accountId": "33be5410-0121-43c5-9d67-26d5f3b0a5eb",
+      "code": "5200",
+      "name": "Utilities Expense",
+      "amount": "2550000.0000"
+    },
+    {
+      "accountId": "cceea008-cd41-4f03-98b0-82e859f96a7a",
+      "code": "5400",
+      "name": "Software and Subscriptions Expense",
+      "amount": "2400000.0000"
+    },
+    {
+      "accountId": "adf9f58c-4534-4f04-a0dc-2e77a3f4a683",
+      "code": "5500",
+      "name": "Rent Expense",
+      "amount": "36000000.0000"
+    }
+  ],
+  "totalOperatingExpenses": "44000000.0000",
+  "operatingIncome": "41800000.0000",
+  "otherIncome": [
+    {
+      "accountId": "e5a6b25f-d1a8-499d-be60-c1f6a882c274",
+      "code": "4900",
+      "name": "Other Income",
+      "amount": "210000.0000"
+    }
+  ],
+  "totalOtherIncome": "210000.0000",
+  "otherExpenses": [
+    {
+      "accountId": "6fa8f7e5-f542-49a8-9234-0d338840935f",
+      "code": "5900",
+      "name": "Bank Charges",
+      "amount": "50000.0000"
+    }
+  ],
+  "totalOtherExpenses": "50000.0000",
+  "netIncome": "41960000.0000"
+}

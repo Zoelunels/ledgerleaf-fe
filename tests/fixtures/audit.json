@@ -1,0 +1,391 @@
+{
+  "items": [
+    {
+      "id": "117",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "period.closed",
+      "entityType": "period",
+      "entityId": "2026-11",
+      "before": {
+        "status": "open"
+      },
+      "after": {
+        "reason": "Month-end close",
+        "status": "closed"
+      },
+      "requestId": "2bdf7a6b-0766-471e-bfdc-75568fd6b2ce",
+      "createdAt": "2026-12-17T04:47:39.292Z"
+    },
+    {
+      "id": "116",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "period.closed",
+      "entityType": "period",
+      "entityId": "2026-10",
+      "before": {
+        "status": "open"
+      },
+      "after": {
+        "reason": "Month-end close",
+        "status": "closed"
+      },
+      "requestId": "e490c746-cc39-4e86-9dd7-0858be09993d",
+      "createdAt": "2026-12-17T04:47:39.253Z"
+    },
+    {
+      "id": "115",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.session_opened",
+      "entityType": "reconciliation_session",
+      "entityId": "a6f0cdd3-a071-485b-9b38-8b9058b9bf4e",
+      "before": null,
+      "after": {
+        "bankAccountId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+        "statementDate": "2026-12-16",
+        "statementEndingBalance": "97425000"
+      },
+      "requestId": "2157df3d-0631-467d-a945-912bfcf119f2",
+      "createdAt": "2026-12-17T04:47:39.235Z"
+    },
+    {
+      "id": "114",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.session_completed",
+      "entityType": "reconciliation_session",
+      "entityId": "2520c60b-967f-4cab-9215-12cb2ff0fdf6",
+      "before": null,
+      "after": {
+        "balanced": true,
+        "importGap": "0.0000",
+        "bookBalance": "79150000.0000",
+        "unmatchedBankNet": "0.0000",
+        "unmatchedBookNet": "0.0000",
+        "unmatchedBookLines": 0,
+        "totalBankTransactions": 11,
+        "unexplainedDifference": "0.0000",
+        "statementEndingBalance": "79150000.0000",
+        "matchedBankTransactions": 11,
+        "computedStatementBalance": "79150000.0000",
+        "unmatchedBankTransactions": 0
+      },
+      "requestId": "e85f02c6-a6da-401a-a4fb-5c3d81927e02",
+      "createdAt": "2026-12-17T04:47:39.204Z"
+    },
+    {
+      "id": "113",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.session_opened",
+      "entityType": "reconciliation_session",
+      "entityId": "2520c60b-967f-4cab-9215-12cb2ff0fdf6",
+      "before": null,
+      "after": {
+        "bankAccountId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+        "statementDate": "2026-11-30",
+        "statementEndingBalance": "79150000"
+      },
+      "requestId": "b4dd6c4c-718d-4b2b-ae15-87f537a05c98",
+      "createdAt": "2026-12-17T04:47:39.190Z"
+    },
+    {
+      "id": "112",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.session_completed",
+      "entityType": "reconciliation_session",
+      "entityId": "9dae8e64-fcfe-4b5a-a6ad-4c3fd6c7c59a",
+      "before": null,
+      "after": {
+        "balanced": true,
+        "importGap": "0.0000",
+        "bookBalance": "61225000.0000",
+        "unmatchedBankNet": "0.0000",
+        "unmatchedBookNet": "0.0000",
+        "unmatchedBookLines": 0,
+        "totalBankTransactions": 5,
+        "unexplainedDifference": "0.0000",
+        "statementEndingBalance": "61225000.0000",
+        "matchedBankTransactions": 5,
+        "computedStatementBalance": "61225000.0000",
+        "unmatchedBankTransactions": 0
+      },
+      "requestId": "2755f877-5c1f-4628-b99c-0c80237991ca",
+      "createdAt": "2026-12-17T04:47:39.153Z"
+    },
+    {
+      "id": "111",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.session_opened",
+      "entityType": "reconciliation_session",
+      "entityId": "9dae8e64-fcfe-4b5a-a6ad-4c3fd6c7c59a",
+      "before": null,
+      "after": {
+        "bankAccountId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+        "statementDate": "2026-10-31",
+        "statementEndingBalance": "61225000"
+      },
+      "requestId": "f7a1a62a-6b0d-4303-8858-58eed8be88d3",
+      "createdAt": "2026-12-17T04:47:39.130Z"
+    },
+    {
+      "id": "110",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "28170e0b-351e-4c0b-b722-b4dd6d4084ff",
+      "before": null,
+      "after": {
+        "amount": "-25000.0000",
+        "method": "suggested",
+        "journal": "JE-000008",
+        "journalLineId": "16344163-4ddd-4f73-85cc-5590f51d8817",
+        "bankTransactionId": "c21c9de1-aedc-4093-9cfc-64dd36e3743c"
+      },
+      "requestId": "b7c4105c-7bf5-4348-9062-dd6afc3c9293",
+      "createdAt": "2026-12-17T04:47:39.106Z"
+    },
+    {
+      "id": "109",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "6d82ab67-e6ae-4418-882e-53a85c7760a4",
+      "before": null,
+      "after": {
+        "amount": "-25000.0000",
+        "method": "suggested",
+        "journal": "JE-000016",
+        "journalLineId": "e93a61fe-1883-4df6-a085-e91bb2565d73",
+        "bankTransactionId": "5853bf78-c514-4f5d-8ac3-5ac43c756898"
+      },
+      "requestId": "cac85a5c-b602-4258-9545-5b18a6b55136",
+      "createdAt": "2026-12-17T04:47:39.082Z"
+    },
+    {
+      "id": "108",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "840cb4a0-71ae-4416-b280-af76cbafe665",
+      "before": null,
+      "after": {
+        "amount": "-500000.0000",
+        "method": "suggested",
+        "journal": "JE-000021",
+        "journalLineId": "264b20aa-8203-4e1e-aac0-0594f1ddfe93",
+        "bankTransactionId": "21fee1d6-d40e-400b-88d3-849a6fbeb618"
+      },
+      "requestId": "bffb9e08-2488-4488-98e6-158e9047a42f",
+      "createdAt": "2026-12-17T04:47:39.059Z"
+    },
+    {
+      "id": "107",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "b0265ec7-7408-44c3-875b-ae80ad6d7edf",
+      "before": null,
+      "after": {
+        "amount": "-1250000.0000",
+        "method": "suggested",
+        "journal": "JE-000012",
+        "journalLineId": "1dfd7f8a-0d09-4b2f-876c-b55423445e84",
+        "bankTransactionId": "b324c86e-092e-49a2-86f4-cb6dcfaf6067"
+      },
+      "requestId": "b68d323f-fc27-4793-b451-cf6d15dc15a4",
+      "createdAt": "2026-12-17T04:47:39.036Z"
+    },
+    {
+      "id": "106",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "6ac9c162-9e4b-4614-a1f5-f97f0277f517",
+      "before": null,
+      "after": {
+        "amount": "-1800000.0000",
+        "method": "suggested",
+        "journal": "JE-000014",
+        "journalLineId": "df68c71b-3e7c-4d7e-b9cd-278383dfe534",
+        "bankTransactionId": "8cb0708c-9650-42ee-8632-310ee54bcac7"
+      },
+      "requestId": "6c1e633d-3ca8-4c5d-b4ca-3f3436a08177",
+      "createdAt": "2026-12-17T04:47:39.012Z"
+    },
+    {
+      "id": "105",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "f21e5abb-682e-4229-adea-12360993bdc6",
+      "before": null,
+      "after": {
+        "amount": "-750000.0000",
+        "method": "suggested",
+        "journal": "JE-000006",
+        "journalLineId": "22c24f18-78ab-4854-a176-9eeef056e7ee",
+        "bankTransactionId": "6f9afa9d-17c9-4664-bbb6-d6b399753275"
+      },
+      "requestId": "fb198f19-7870-4b78-9d1f-6456f9ba9a47",
+      "createdAt": "2026-12-17T04:47:38.989Z"
+    },
+    {
+      "id": "104",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "88947ab8-2fb5-4216-9ae7-1db08a678eac",
+      "before": null,
+      "after": {
+        "amount": "-12000000.0000",
+        "method": "suggested",
+        "journal": "JE-000020",
+        "journalLineId": "efff8599-67e0-4580-ba9f-6b79edc2ce31",
+        "bankTransactionId": "edfabebc-1e65-41c0-883d-cd24fc6d3aa7"
+      },
+      "requestId": "24122974-906f-4708-bac9-581de2205895",
+      "createdAt": "2026-12-17T04:47:38.965Z"
+    },
+    {
+      "id": "103",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "f015583e-a0a6-4e2a-9a84-4622dd551e32",
+      "before": null,
+      "after": {
+        "amount": "48000000.0000",
+        "method": "suggested",
+        "journal": "JE-000018",
+        "journalLineId": "1df98c68-47fd-4244-ba27-a3662cac2ed7",
+        "bankTransactionId": "ec7d09b9-a58d-4021-aebe-4b17b19e5ed5"
+      },
+      "requestId": "8b9f46b6-3b7e-4aed-ae39-679e45d1359b",
+      "createdAt": "2026-12-17T04:47:38.942Z"
+    },
+    {
+      "id": "102",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "4675bb44-509c-4a44-87ae-17a4e9eb56c5",
+      "before": null,
+      "after": {
+        "amount": "-22000000.0000",
+        "method": "suggested",
+        "journal": "JE-000011",
+        "journalLineId": "699c4cf4-2e33-499b-9d80-03ba38f7f6f2",
+        "bankTransactionId": "d2c6bd57-3366-4a21-8069-a00f839ed7c3"
+      },
+      "requestId": "2a14e8e7-ce2d-4b57-85d5-1ed7d2e834ba",
+      "createdAt": "2026-12-17T04:47:38.920Z"
+    },
+    {
+      "id": "101",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "1c9aeda7-2c12-4695-b531-ab964d12d66b",
+      "before": null,
+      "after": {
+        "amount": "-12000000.0000",
+        "method": "suggested",
+        "journal": "JE-000005",
+        "journalLineId": "e9bc0a6b-7125-413b-8080-46e8529d9830",
+        "bankTransactionId": "ccb87aca-a83c-47d9-a6dd-09e21731fea8"
+      },
+      "requestId": "3a5a78f0-230f-4d1e-8ca7-998b52513fa2",
+      "createdAt": "2026-12-17T04:47:38.896Z"
+    },
+    {
+      "id": "100",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "5733c078-a8f2-4d8b-ac95-e6afbccfd3b2",
+      "before": null,
+      "after": {
+        "amount": "-12000000.0000",
+        "method": "suggested",
+        "journal": "JE-000013",
+        "journalLineId": "0e42efeb-fe75-4d6d-b3b7-2cf37763ec0f",
+        "bankTransactionId": "b5e22125-7bb7-4a51-b457-1ed684b82c38"
+      },
+      "requestId": "a4574951-b337-4831-9c15-c2e4b3ddad7b",
+      "createdAt": "2026-12-17T04:47:38.870Z"
+    },
+    {
+      "id": "99",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "6ca68d91-1efc-4e0d-b1f6-c0437c01d1ab",
+      "before": null,
+      "after": {
+        "amount": "55000000.0000",
+        "method": "suggested",
+        "journal": "JE-000010",
+        "journalLineId": "b58b20f8-46ca-459c-a49f-4d0904d3d211",
+        "bankTransactionId": "7ecce01f-69fa-4ebf-981e-27a2cff2239b"
+      },
+      "requestId": "865b99e2-74c4-4da1-a8f4-d1e2f13dbff9",
+      "createdAt": "2026-12-17T04:47:38.842Z"
+    },
+    {
+      "id": "98",
+      "actorId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "actorName": "Demo Accountant",
+      "actorRole": "accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "8f4c7f12-729c-4333-906f-02186e731b08",
+      "before": null,
+      "after": {
+        "amount": "-19200000.0000",
+        "method": "suggested",
+        "journal": "JE-000019",
+        "journalLineId": "4f6a729c-b14d-4214-82a2-380a6e21c6f0",
+        "bankTransactionId": "33921bfa-6151-476d-8e20-66245a1baebb"
+      },
+      "requestId": "53678607-efb5-49af-9725-c05fc3b1bf38",
+      "createdAt": "2026-12-17T04:47:38.818Z"
+    }
+  ],
+  "nextBefore": "98"
+}

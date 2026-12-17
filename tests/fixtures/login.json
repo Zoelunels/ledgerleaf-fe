@@ -1,0 +1,9 @@
+{
+  "token": "REDACTED-TOKEN",
+  "expiresIn": 28800,
+  "user": {
+    "id": "76f45bc2-8950-4bcb-924f-53ac9234035d",
+    "email": "demo@ledgerleaf.local",
+    "name": "Demo Owner"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "id": "1e9aa9c1-ff7c-4ebd-9114-79d8d03ac09a",
+      "name": "Kopi Senja Demo (synthetic data)",
+      "baseCurrency": "IDR",
+      "isDemo": true,
+      "role": "owner",
+      "createdAt": "2026-12-17T04:47:35.503Z"
+    }
+  ]
+}

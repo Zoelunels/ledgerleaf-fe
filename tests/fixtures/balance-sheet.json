@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-12-16",
+  "assets": [
+    {
+      "accountId": "b5ca3897-9b6f-4cfa-8a1d-b62ec0f3162d",
+      "code": "1100",
+      "name": "Bank",
+      "amount": "95450000.0000"
+    },
+    {
+      "accountId": "55b0ca82-71f1-4859-be00-ee12c04b9735",
+      "code": "1110",
+      "name": "Bank - Savings",
+      "amount": "20210000.0000"
+    }
+  ],
+  "totalAssets": "115660000.0000",
+  "liabilities": [
+    {
+      "accountId": "5e6d5ac9-7fe4-49ea-b3da-04b35e0bbc02",
+      "code": "2000",
+      "name": "Accounts Payable",
+      "amount": "3700000.0000"
+    }
+  ],
+  "totalLiabilities": "3700000.0000",
+  "equity": [
+    {
+      "accountId": "1cb67ccb-f55c-4995-9271-c8555168f1a2",
+      "code": "3000",
+      "name": "Owner's Equity",
+      "amount": "70000000.0000"
+    }
+  ],
+  "totalEquityAccounts": "70000000.0000",
+  "netIncomeToDate": "41960000.0000",
+  "totalEquity": "111960000.0000",
+  "totalLiabilitiesAndEquity": "115660000.0000",
+  "balanced": true,
+  "difference": "0.0000"
+}

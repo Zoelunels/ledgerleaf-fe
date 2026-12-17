@@ -1,0 +1,38 @@
+{
+  "id": "fe1a50b5-f90d-4e13-85ab-55a251356806",
+  "code": "CLOUDNUSA",
+  "name": "CloudNusa Hosting (demo)",
+  "email": "billing@cloudnusa.example",
+  "phone": "",
+  "address": "",
+  "taxId": "",
+  "notes": "Synthetic demo vendor",
+  "isActive": true,
+  "createdAt": "2026-12-17T04:47:36.047Z",
+  "updatedAt": "2026-12-17T04:47:36.047Z",
+  "expenseCount": 2,
+  "postedTotal": "2400000.0000",
+  "outstandingTotal": "2400000.0000",
+  "recentExpenses": [
+    {
+      "id": "b99d37c4-eed5-4bdc-afbb-dfd57bf3d91a",
+      "number": "EXP-000013",
+      "description": "Point-of-sale hosting (possible duplicate)",
+      "expenseDate": "2026-12-15",
+      "amount": "5000000.0000",
+      "currency": "IDR",
+      "status": "rejected",
+      "paymentStatus": "unpaid"
+    },
+    {
+      "id": "961afcb6-3ac7-414b-aeb2-66453259cbe7",
+      "number": "EXP-000006",
+      "description": "Point-of-sale hosting, annual add-on",
+      "expenseDate": "2026-11-22",
+      "amount": "2400000.0000",
+      "currency": "IDR",
+      "status": "posted",
+      "paymentStatus": "unpaid"
+    }
+  ]
+}

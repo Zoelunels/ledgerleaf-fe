@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "id": "a6f0cdd3-a071-485b-9b38-8b9058b9bf4e",
+      "bankAccountId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+      "bankAccountName": "Operating account",
+      "statementDate": "2026-12-16",
+      "statementEndingBalance": "97425000.0000",
+      "status": "open",
+      "snapshot": null,
+      "createdByName": "Demo Accountant",
+      "createdAt": "2026-12-17T04:47:39.235Z",
+      "completedAt": null
+    },
+    {
+      "id": "2520c60b-967f-4cab-9215-12cb2ff0fdf6",
+      "bankAccountId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+      "bankAccountName": "Operating account",
+      "statementDate": "2026-11-30",
+      "statementEndingBalance": "79150000.0000",
+      "status": "completed",
+      "snapshot": {
+        "balanced": true,
+        "importGap": "0.0000",
+        "bookBalance": "79150000.0000",
+        "unmatchedBankNet": "0.0000",
+        "unmatchedBookNet": "0.0000",
+        "unmatchedBookLines": 0,
+        "totalBankTransactions": 11,
+        "unexplainedDifference": "0.0000",
+        "statementEndingBalance": "79150000.0000",
+        "matchedBankTransactions": 11,
+        "computedStatementBalance": "79150000.0000",
+        "unmatchedBankTransactions": 0
+      },
+      "createdByName": "Demo Accountant",
+      "createdAt": "2026-12-17T04:47:39.190Z",
+      "completedAt": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "id": "9dae8e64-fcfe-4b5a-a6ad-4c3fd6c7c59a",
+      "bankAccountId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+      "bankAccountName": "Operating account",
+      "statementDate": "2026-10-31",
+      "statementEndingBalance": "61225000.0000",
+      "status": "completed",
+      "snapshot": {
+        "balanced": true,
+        "importGap": "0.0000",
+        "bookBalance": "61225000.0000",
+        "unmatchedBankNet": "0.0000",
+        "unmatchedBookNet": "0.0000",
+        "unmatchedBookLines": 0,
+        "totalBankTransactions": 5,
+        "unexplainedDifference": "0.0000",
+        "statementEndingBalance": "61225000.0000",
+        "matchedBankTransactions": 5,
+        "computedStatementBalance": "61225000.0000",
+        "unmatchedBankTransactions": 0
+      },
+      "createdByName": "Demo Accountant",
+      "createdAt": "2026-12-17T04:47:39.130Z",
+      "completedAt": "2026-12-16T10:00:00.000Z"
+    }
+  ]
+}

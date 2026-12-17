@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "userId": "76f45bc2-8950-4bcb-924f-53ac9234035d",
+      "name": "Demo Owner",
+      "email": "demo@ledgerleaf.local",
+      "role": "owner",
+      "createdAt": "2026-12-17T04:47:35.503Z"
+    },
+    {
+      "userId": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+      "name": "Demo Accountant",
+      "email": "accountant@ledgerleaf.local",
+      "role": "accountant",
+      "createdAt": "2026-12-17T04:47:35.637Z"
+    },
+    {
+      "userId": "ea3a79f8-7319-430d-bd78-466c4c108a28",
+      "name": "Demo Approver",
+      "email": "approver@ledgerleaf.local",
+      "role": "approver",
+      "createdAt": "2026-12-17T04:47:35.660Z"
+    },
+    {
+      "userId": "07792b57-a2e3-4159-94aa-b34453f861c6",
+      "name": "Demo Viewer",
+      "email": "viewer@ledgerleaf.local",
+      "role": "viewer",
+      "createdAt": "2026-12-17T04:47:35.680Z"
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "items": [
+    {
+      "id": "73a25716-b6df-447c-bca9-447a591d30d7",
+      "number": null,
+      "status": "draft",
+      "transactionDate": "2026-12-16",
+      "postingDate": null,
+      "description": "Staff snacks (draft, not posted)",
+      "reference": "",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": null,
+        "name": null
+      },
+      "createdAt": "2026-12-17T04:47:38.586Z",
+      "postedAt": null,
+      "totalDebit": "150000.0000",
+      "totalCredit": "150000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "cad5068d-f07e-4200-b8e7-e3ab8296810c",
+      "number": "JE-000022",
+      "status": "posted",
+      "transactionDate": "2026-12-12",
+      "postingDate": "2026-12-12",
+      "description": "EXP-000009 Electricity, December",
+      "reference": "EXP-000009",
+      "sourceType": "expense",
+      "sourceId": "5fb11bb4-5491-45ac-857f-4bb95d24d1e2",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:38.153Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "1300000.0000",
+      "totalCredit": "1300000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "888ce9cb-da56-4e38-8e2c-3e20fdd7eff2",
+      "number": "JE-000024",
+      "status": "posted",
+      "transactionDate": "2026-12-11",
+      "postingDate": "2026-12-11",
+      "description": "Reversal of JE-000023: Posted without an invoice",
+      "reference": "JE-000023",
+      "sourceType": "reversal",
+      "sourceId": "cb13d30c-7eaa-4adb-9dab-60ac224b0655",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": "cb13d30c-7eaa-4adb-9dab-60ac224b0655",
+      "reversedById": null,
+      "reversalReason": "Posted without an invoice",
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:38.524Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "300000.0000",
+      "totalCredit": "300000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "cb13d30c-7eaa-4adb-9dab-60ac224b0655",
+      "number": "JE-000023",
+      "status": "reversed",
+      "transactionDate": "2026-12-10",
+      "postingDate": "2026-12-10",
+      "description": "Courier paid (booked to wrong account)",
+      "reference": "",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": "888ce9cb-da56-4e38-8e2c-3e20fdd7eff2",
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:38.463Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "300000.0000",
+      "totalCredit": "300000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "40ff7de7-0cf2-4158-a2ed-fe918a8a63d4",
+      "number": "JE-000021",
+      "status": "posted",
+      "transactionDate": "2026-12-09",
+      "postingDate": "2026-12-09",
+      "description": "EXP-000008 Printer paper",
+      "reference": "EXP-000008",
+      "sourceType": "expense",
+      "sourceId": "7fd2fb30-5f3c-47b6-b31a-f50b9f99075a",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:38.011Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "500000.0000",
+      "totalCredit": "500000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "ad923d9a-4d0b-48d3-8159-c9789bb5a020",
+      "number": "JE-000020",
+      "status": "posted",
+      "transactionDate": "2026-12-08",
+      "postingDate": "2026-12-08",
+      "description": "EXP-000007 Shop rent, December",
+      "reference": "EXP-000007",
+      "sourceType": "expense",
+      "sourceId": "3ce7fc01-999d-44f9-9c0e-8f4d98290c46",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.866Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "12000000.0000",
+      "totalCredit": "12000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "14de5959-0aa1-4b0e-bee6-594f278723f6",
+      "number": "JE-000019",
+      "status": "posted",
+      "transactionDate": "2026-12-06",
+      "postingDate": "2026-12-06",
+      "description": "Cost of goods sold (COGS-DEC)",
+      "reference": "COGS-DEC",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.718Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "19200000.0000",
+      "totalCredit": "19200000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "53334a6d-a3a4-46f5-8a05-8eaf66802a52",
+      "number": "JE-000018",
+      "status": "posted",
+      "transactionDate": "2026-12-05",
+      "postingDate": "2026-12-05",
+      "description": "Daily sales deposit (SALES-DEC)",
+      "reference": "SALES-DEC",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.656Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "48000000.0000",
+      "totalCredit": "48000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "307b81c1-b887-4aa1-9c28-d17af395cfbb",
+      "number": "JE-000017",
+      "status": "posted",
+      "transactionDate": "2026-11-30",
+      "postingDate": "2026-11-30",
+      "description": "Savings interest, November",
+      "reference": "",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.592Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "110000.0000",
+      "totalCredit": "110000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "241894dc-0525-4dae-b594-e55c90a3bc3f",
+      "number": "JE-000016",
+      "status": "posted",
+      "transactionDate": "2026-11-30",
+      "postingDate": "2026-11-30",
+      "description": "Bank administration fee, November",
+      "reference": "",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.530Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "25000.0000",
+      "totalCredit": "25000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "4bb3caef-bcf9-4a1a-9cb1-7d601cc34af2",
+      "number": "JE-000015",
+      "status": "posted",
+      "transactionDate": "2026-11-22",
+      "postingDate": "2026-11-22",
+      "description": "EXP-000006 Point-of-sale hosting, annual add-on",
+      "reference": "EXP-000006",
+      "sourceType": "expense",
+      "sourceId": "961afcb6-3ac7-414b-aeb2-66453259cbe7",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.465Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "2400000.0000",
+      "totalCredit": "2400000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "7cc93813-74fe-4b1d-9d5f-4a3f986987c7",
+      "number": "JE-000014",
+      "status": "posted",
+      "transactionDate": "2026-11-14",
+      "postingDate": "2026-11-14",
+      "description": "EXP-000005 Delivery runs, November",
+      "reference": "EXP-000005",
+      "sourceType": "expense",
+      "sourceId": "47c95298-6c90-4e3e-a552-84e2d0aee3f4",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.316Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "1800000.0000",
+      "totalCredit": "1800000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "be3f99dd-5feb-49e7-8011-189ae1ce4a1e",
+      "number": "JE-000013",
+      "status": "posted",
+      "transactionDate": "2026-11-08",
+      "postingDate": "2026-11-08",
+      "description": "EXP-000004 Shop rent, November",
+      "reference": "EXP-000004",
+      "sourceType": "expense",
+      "sourceId": "6b870706-b63a-4f1f-8bcd-9f8b759806b1",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.169Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "12000000.0000",
+      "totalCredit": "12000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "6e7890ac-4dae-47d8-8ec1-5b98fb93d8d5",
+      "number": "JE-000011",
+      "status": "posted",
+      "transactionDate": "2026-11-06",
+      "postingDate": "2026-11-06",
+      "description": "Cost of goods sold (COGS-NOV)",
+      "reference": "COGS-NOV",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.941Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "22000000.0000",
+      "totalCredit": "22000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "712fb9ca-62c1-40b6-b8fb-a6d139d0ae51",
+      "number": "JE-000012",
+      "status": "posted",
+      "transactionDate": "2026-11-05",
+      "postingDate": "2026-11-05",
+      "description": "Payment of EXP-000003 Electricity, October",
+      "reference": "EXP-000003",
+      "sourceType": "expense_payment",
+      "sourceId": "2b43b337-c42b-408c-93e1-4d87d3a380af",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:37.008Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "1250000.0000",
+      "totalCredit": "1250000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "b3aecf2c-17aa-4e25-b3e4-5798d85a922f",
+      "number": "JE-000010",
+      "status": "posted",
+      "transactionDate": "2026-11-05",
+      "postingDate": "2026-11-05",
+      "description": "Daily sales deposit (SALES-NOV)",
+      "reference": "SALES-NOV",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.875Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "55000000.0000",
+      "totalCredit": "55000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "6bdd5d06-b56c-4771-88af-df016a92c576",
+      "number": "JE-000009",
+      "status": "posted",
+      "transactionDate": "2026-10-31",
+      "postingDate": "2026-10-31",
+      "description": "Savings interest, October",
+      "reference": "",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.810Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "100000.0000",
+      "totalCredit": "100000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "bd8ecc93-9f69-46b5-a39b-62f7f4f47f55",
+      "number": "JE-000008",
+      "status": "posted",
+      "transactionDate": "2026-10-31",
+      "postingDate": "2026-10-31",
+      "description": "Bank administration fee, October",
+      "reference": "",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.745Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "25000.0000",
+      "totalCredit": "25000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "3c03c700-0a3f-4759-a280-30a997130380",
+      "number": "JE-000007",
+      "status": "posted",
+      "transactionDate": "2026-10-20",
+      "postingDate": "2026-10-20",
+      "description": "EXP-000003 Electricity, October",
+      "reference": "EXP-000003",
+      "sourceType": "expense",
+      "sourceId": "2b43b337-c42b-408c-93e1-4d87d3a380af",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.680Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "1250000.0000",
+      "totalCredit": "1250000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "c5e9ea18-263c-400b-80ee-b3e6146395ad",
+      "number": "JE-000006",
+      "status": "posted",
+      "transactionDate": "2026-10-12",
+      "postingDate": "2026-10-12",
+      "description": "EXP-000002 Paper, ink and receipt rolls",
+      "reference": "EXP-000002",
+      "sourceType": "expense",
+      "sourceId": "862a46d8-2e19-4f35-8f50-191d19e58138",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.529Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "750000.0000",
+      "totalCredit": "750000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "0abf5716-7b29-4789-917a-638f0b532ef9",
+      "number": "JE-000005",
+      "status": "posted",
+      "transactionDate": "2026-10-08",
+      "postingDate": "2026-10-08",
+      "description": "EXP-000001 Shop rent, October",
+      "reference": "EXP-000001",
+      "sourceType": "expense",
+      "sourceId": "909dc53a-b852-4277-ba76-16e3222c5fdd",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.358Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "12000000.0000",
+      "totalCredit": "12000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "167f8ce9-5df7-4543-a520-44d4c81f8419",
+      "number": "JE-000004",
+      "status": "posted",
+      "transactionDate": "2026-10-06",
+      "postingDate": "2026-10-06",
+      "description": "Cost of goods sold (COGS-OCT)",
+      "reference": "COGS-OCT",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.143Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "16000000.0000",
+      "totalCredit": "16000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "4994c0eb-9e2b-4624-8e12-aec2426c95e6",
+      "number": "JE-000003",
+      "status": "posted",
+      "transactionDate": "2026-10-05",
+      "postingDate": "2026-10-05",
+      "description": "Daily sales deposit (SALES-OCT)",
+      "reference": "SALES-OCT",
+      "sourceType": "manual",
+      "sourceId": null,
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "postedBy": {
+        "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+        "name": "Demo Accountant"
+      },
+      "createdAt": "2026-12-17T04:47:36.066Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "40000000.0000",
+      "totalCredit": "40000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "0425693b-776b-4ff1-96e7-fe3cddfe8514",
+      "number": "JE-000002",
+      "status": "posted",
+      "transactionDate": "2026-10-01",
+      "postingDate": "2026-10-01",
+      "description": "Opening balance: Savings account",
+      "reference": "OPENING",
+      "sourceType": "opening",
+      "sourceId": "65ea2479-4abe-48d0-9ed1-3b1a1b76b951",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "76f45bc2-8950-4bcb-924f-53ac9234035d",
+        "name": "Demo Owner"
+      },
+      "postedBy": {
+        "id": "76f45bc2-8950-4bcb-924f-53ac9234035d",
+        "name": "Demo Owner"
+      },
+      "createdAt": "2026-12-17T04:47:35.902Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "20000000.0000",
+      "totalCredit": "20000000.0000",
+      "lineCount": 2
+    },
+    {
+      "id": "3526a529-54ae-41bd-b110-101596b5fbb3",
+      "number": "JE-000001",
+      "status": "posted",
+      "transactionDate": "2026-10-01",
+      "postingDate": "2026-10-01",
+      "description": "Opening balance: Operating account",
+      "reference": "OPENING",
+      "sourceType": "opening",
+      "sourceId": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+      "sourceRef": null,
+      "currency": "IDR",
+      "reversesId": null,
+      "reversedById": null,
+      "reversalReason": null,
+      "createdBy": {
+        "id": "76f45bc2-8950-4bcb-924f-53ac9234035d",
+        "name": "Demo Owner"
+      },
+      "postedBy": {
+        "id": "76f45bc2-8950-4bcb-924f-53ac9234035d",
+        "name": "Demo Owner"
+      },
+      "createdAt": "2026-12-17T04:47:35.762Z",
+      "postedAt": "2026-12-16T10:00:00.000Z",
+      "totalDebit": "50000000.0000",
+      "totalCredit": "50000000.0000",
+      "lineCount": 2
+    }
+  ],
+  "limit": 50,
+  "offset": 0
+}

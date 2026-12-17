@@ -1,0 +1,52 @@
+{
+  "id": "cad5068d-f07e-4200-b8e7-e3ab8296810c",
+  "number": "JE-000022",
+  "status": "posted",
+  "transactionDate": "2026-12-12",
+  "postingDate": "2026-12-12",
+  "description": "EXP-000009 Electricity, December",
+  "reference": "EXP-000009",
+  "sourceType": "expense",
+  "sourceId": "5fb11bb4-5491-45ac-857f-4bb95d24d1e2",
+  "sourceRef": null,
+  "currency": "IDR",
+  "reversesId": null,
+  "reversedById": null,
+  "reversalReason": null,
+  "createdBy": {
+    "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+    "name": "Demo Accountant"
+  },
+  "postedBy": {
+    "id": "a6d909cc-8e8b-40e4-b469-c71323f01a8b",
+    "name": "Demo Accountant"
+  },
+  "createdAt": "2026-12-17T04:47:38.153Z",
+  "postedAt": "2026-12-16T10:00:00.000Z",
+  "totalDebit": "1300000.0000",
+  "totalCredit": "1300000.0000",
+  "lines": [
+    {
+      "id": "8abb741f-4526-4ae7-8313-b7adb045fba1",
+      "lineNo": 1,
+      "accountId": "33be5410-0121-43c5-9d67-26d5f3b0a5eb",
+      "accountCode": "5200",
+      "accountName": "Utilities Expense",
+      "debit": "1300000.0000",
+      "credit": "0.0000",
+      "description": "Electricity, December",
+      "metadata": {}
+    },
+    {
+      "id": "d1ee50f5-7205-4e45-8a89-1e5e48bb601f",
+      "lineNo": 2,
+      "accountId": "5e6d5ac9-7fe4-49ea-b3da-04b35e0bbc02",
+      "accountCode": "2000",
+      "accountName": "Accounts Payable",
+      "debit": "0.0000",
+      "credit": "1300000.0000",
+      "description": "Electricity, December",
+      "metadata": {}
+    }
+  ]
+}

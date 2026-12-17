@@ -1,0 +1,145 @@
+{
+  "company": {
+    "name": "Kopi Senja Demo (synthetic data)",
+    "baseCurrency": "IDR",
+    "isDemo": true
+  },
+  "asOf": "2026-12-16",
+  "currentPeriod": {
+    "year": 2026,
+    "month": 12,
+    "status": "open"
+  },
+  "counts": {
+    "pendingApprovals": 1,
+    "draftExpenses": 1,
+    "postedJournals": 24,
+    "draftJournals": 1,
+    "postedExpenses": 9
+  },
+  "expenses": {
+    "monthToDate": "33000000.0000",
+    "yearToDate": "101250000.0000"
+  },
+  "cashAndBank": {
+    "total": "115660000.0000",
+    "accounts": [
+      {
+        "id": "258e5b51-ed6a-4d74-974b-b942721cfe30",
+        "name": "Operating account",
+        "bookBalance": "95450000.0000"
+      },
+      {
+        "id": "65ea2479-4abe-48d0-9ed1-3b1a1b76b951",
+        "name": "Savings account",
+        "bookBalance": "20210000.0000"
+      }
+    ]
+  },
+  "payables": {
+    "outstanding": "3700000.0000"
+  },
+  "reconciliation": {
+    "totalBankTransactions": 17,
+    "unmatchedBankTransactions": 2,
+    "percentMatched": 88.2
+  },
+  "trend": [
+    {
+      "month": "2026-07",
+      "revenue": "0",
+      "expenses": "0"
+    },
+    {
+      "month": "2026-08",
+      "revenue": "0",
+      "expenses": "0"
+    },
+    {
+      "month": "2026-09",
+      "revenue": "0",
+      "expenses": "0"
+    },
+    {
+      "month": "2026-10",
+      "revenue": "40100000.0000",
+      "expenses": "30025000.0000"
+    },
+    {
+      "month": "2026-11",
+      "revenue": "55110000.0000",
+      "expenses": "38225000.0000"
+    },
+    {
+      "month": "2026-12",
+      "revenue": "48000000.0000",
+      "expenses": "33000000.0000"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "117",
+      "actorName": "Demo Accountant",
+      "action": "period.closed",
+      "entityType": "period",
+      "entityId": "2026-11",
+      "createdAt": "2026-12-17T04:47:39.292Z"
+    },
+    {
+      "id": "116",
+      "actorName": "Demo Accountant",
+      "action": "period.closed",
+      "entityType": "period",
+      "entityId": "2026-10",
+      "createdAt": "2026-12-17T04:47:39.253Z"
+    },
+    {
+      "id": "115",
+      "actorName": "Demo Accountant",
+      "action": "reconciliation.session_opened",
+      "entityType": "reconciliation_session",
+      "entityId": "a6f0cdd3-a071-485b-9b38-8b9058b9bf4e",
+      "createdAt": "2026-12-17T04:47:39.235Z"
+    },
+    {
+      "id": "114",
+      "actorName": "Demo Accountant",
+      "action": "reconciliation.session_completed",
+      "entityType": "reconciliation_session",
+      "entityId": "2520c60b-967f-4cab-9215-12cb2ff0fdf6",
+      "createdAt": "2026-12-17T04:47:39.204Z"
+    },
+    {
+      "id": "113",
+      "actorName": "Demo Accountant",
+      "action": "reconciliation.session_opened",
+      "entityType": "reconciliation_session",
+      "entityId": "2520c60b-967f-4cab-9215-12cb2ff0fdf6",
+      "createdAt": "2026-12-17T04:47:39.190Z"
+    },
+    {
+      "id": "112",
+      "actorName": "Demo Accountant",
+      "action": "reconciliation.session_completed",
+      "entityType": "reconciliation_session",
+      "entityId": "9dae8e64-fcfe-4b5a-a6ad-4c3fd6c7c59a",
+      "createdAt": "2026-12-17T04:47:39.153Z"
+    },
+    {
+      "id": "111",
+      "actorName": "Demo Accountant",
+      "action": "reconciliation.session_opened",
+      "entityType": "reconciliation_session",
+      "entityId": "9dae8e64-fcfe-4b5a-a6ad-4c3fd6c7c59a",
+      "createdAt": "2026-12-17T04:47:39.130Z"
+    },
+    {
+      "id": "110",
+      "actorName": "Demo Accountant",
+      "action": "reconciliation.matched",
+      "entityType": "reconciliation_match",
+      "entityId": "28170e0b-351e-4c0b-b722-b4dd6d4084ff",
+      "createdAt": "2026-12-17T04:47:39.106Z"
+    }
+  ]
+}

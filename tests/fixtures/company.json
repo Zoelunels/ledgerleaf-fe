@@ -1,0 +1,11 @@
+{
+  "id": "1e9aa9c1-ff7c-4ebd-9114-79d8d03ac09a",
+  "name": "Kopi Senja Demo (synthetic data)",
+  "baseCurrency": "IDR",
+  "isDemo": true,
+  "payablesAccountId": "5e6d5ac9-7fe4-49ea-b3da-04b35e0bbc02",
+  "inputTaxAccountId": "e9b6a148-59ed-4d40-973f-6eec30e16bdf",
+  "allowSelfApproval": false,
+  "createdAt": "2026-12-17T04:47:35.503Z",
+  "role": "owner"
+}

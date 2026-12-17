@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "fe1a50b5-f90d-4e13-85ab-55a251356806",
+      "code": "CLOUDNUSA",
+      "name": "CloudNusa Hosting (demo)",
+      "email": "billing@cloudnusa.example",
+      "phone": "",
+      "address": "",
+      "taxId": "",
+      "notes": "Synthetic demo vendor",
+      "isActive": true,
+      "createdAt": "2026-12-17T04:47:36.047Z",
+      "updatedAt": "2026-12-17T04:47:36.047Z",
+      "expenseCount": 2
+    },
+    {
+      "id": "b465afca-69b5-4187-a332-3aba9b19843b",
+      "code": "GEDUNG",
+      "name": "Gedung Prima Property (demo)",
+      "email": "billing@gedung.example",
+      "phone": "",
+      "address": "",
+      "taxId": "",
+      "notes": "Synthetic demo vendor",
+      "isActive": true,
+      "createdAt": "2026-12-17T04:47:35.973Z",
+      "updatedAt": "2026-12-17T04:47:35.973Z",
+      "expenseCount": 3
+    },
+    {
+      "id": "12874cb1-2d75-4af3-93c0-dd1a2c488769",
+      "code": "LISTRIK",
+      "name": "Listrik Mandiri Utilities (demo)",
+      "email": "billing@listrik.example",
+      "phone": "",
+      "address": "",
+      "taxId": "",
+      "notes": "Synthetic demo vendor",
+      "isActive": true,
+      "createdAt": "2026-12-17T04:47:36.030Z",
+      "updatedAt": "2026-12-17T04:47:36.030Z",
+      "expenseCount": 2
+    },
+    {
+      "id": "b1875bea-d691-4bc8-990a-621a23710130",
+      "code": "PUSTAKA",
+      "name": "Pustaka Office Supplies (demo)",
+      "email": "billing@pustaka.example",
+      "phone": "",
+      "address": "",
+      "taxId": "",
+      "notes": "Synthetic demo vendor",
+      "isActive": true,
+      "createdAt": "2026-12-17T04:47:35.996Z",
+      "updatedAt": "2026-12-17T04:47:35.996Z",
+      "expenseCount": 4
+    },
+    {
+      "id": "0517a730-95ba-4375-9d40-63d51a71d082",
+      "code": "TRANSNUSA",
+      "name": "Trans Nusa Logistics (demo)",
+      "email": "billing@transnusa.example",
+      "phone": "",
+      "address": "",
+      "taxId": "",
+      "notes": "Synthetic demo vendor",
+      "isActive": true,
+      "createdAt": "2026-12-17T04:47:36.013Z",
+      "updatedAt": "2026-12-17T04:47:36.013Z",
+      "expenseCount": 2
+    }
+  ],
+  "limit": 50,
+  "offset": 0
+}

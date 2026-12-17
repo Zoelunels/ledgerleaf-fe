@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "72456b5c-38f6-4129-8092-6acddde902e9",
+      "name": "Bank charges",
+      "accountId": "6fa8f7e5-f542-49a8-9234-0d338840935f",
+      "accountCode": "5900",
+      "accountName": "Bank Charges",
+      "isActive": true
+    },
+    {
+      "id": "e5e5596b-7bae-4106-a356-645092ad82b6",
+      "name": "Meals and entertainment",
+      "accountId": "2bc2e4a3-9676-4797-9b7b-eafa74d84ba8",
+      "accountCode": "5300",
+      "accountName": "Meals and Entertainment Expense",
+      "isActive": true
+    },
+    {
+      "id": "7ce4a0d6-bb7d-415a-9f34-1c84f8dd431b",
+      "name": "Office supplies",
+      "accountId": "95389adb-8ff6-40d7-8be5-43ab601894ae",
+      "accountCode": "5000",
+      "accountName": "Office Supplies Expense",
+      "isActive": true
+    },
+    {
+      "id": "27007a8f-6ae5-445a-aecd-91595d4556f4",
+      "name": "Rent",
+      "accountId": "adf9f58c-4534-4f04-a0dc-2e77a3f4a683",
+      "accountCode": "5500",
+      "accountName": "Rent Expense",
+      "isActive": true
+    },
+    {
+      "id": "2e2f594e-777d-4e02-9378-20c04d4e3261",
+      "name": "Software and subscriptions",
+      "accountId": "cceea008-cd41-4f03-98b0-82e859f96a7a",
+      "accountCode": "5400",
+      "accountName": "Software and Subscriptions Expense",
+      "isActive": true
+    },
+    {
+      "id": "28cb92fa-7737-485b-befa-a875134f9b50",
+      "name": "Transportation",
+      "accountId": "6f6f7fb2-8895-404c-bd79-776a1b8ed42a",
+      "accountCode": "5100",
+      "accountName": "Transportation Expense",
+      "isActive": true
+    },
+    {
+      "id": "7f9a1240-c4b6-447b-8349-31979bd30d00",
+      "name": "Utilities",
+      "accountId": "33be5410-0121-43c5-9d67-26d5f3b0a5eb",
+      "accountCode": "5200",
+      "accountName": "Utilities Expense",
+      "isActive": true
+    }
+  ]
+}
