@@ -3,7 +3,8 @@ import { type APIRequestContext, expect, type Page } from "@playwright/test";
 export const API = process.env.E2E_API_URL ?? "http://localhost:8080";
 /** Unique per run so the suite can be re-run against the same database. */
 export const RUN = Date.now().toString(36);
-export const PASSWORD = "E2e-passw0rd-1";
+/** Random per run: the users exist only in the disposable test database. */
+export const PASSWORD = `Pw1-${crypto.randomUUID()}`;
 
 export const dialog = (page: Page) => page.locator("dialog[open]");
 
